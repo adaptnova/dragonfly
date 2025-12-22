@@ -7,6 +7,8 @@ import argparse
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 def simulate_balls_into_bins(balls: int, bins: int, threshold: int, exact, trials=10000):
     """Simulate throwing M balls into N bins for a given number of trials."""
     counts = np.zeros(bins, dtype=int)
